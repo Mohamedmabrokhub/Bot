@@ -562,6 +562,8 @@ async function connect() {
   });
 }
 
+
+
 ['SIGINT', 'SIGTERM'].forEach((s) => process.on(s, () => { saveData(); process.exit(0); }));
 process.on('unhandledRejection', (e) => log('خطأ غير متوقع: ' + (e && e.message), 'error'));
 
